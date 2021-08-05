@@ -1,4 +1,3 @@
-# Kalkulator - instrukcje wyboru
 ## Spis treści
 * [Instrukcja if-else](#Instrukcja_if-else)
 * [Instrukcja switch](#Instrukcja_switch)
