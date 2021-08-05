@@ -4,4 +4,4 @@ Z menu po prawej można wybrać właściwą lekcję.
 Powodzenia!
 
 ## Link do kursu
-[Poklikajmy - podstawy C#](https://youtu.be/daIjsicyZBk)
+[Poklikajmy - podstawy C#](https://youtube.com/playlist?list=PLx1_JD_bP0bkEaCuyJZS4CbrSMLpKnBhl)
